@@ -1,0 +1,11 @@
+user_id,group,revenue
+1,control,10.5
+2,control,12.3
+3,control,9.8
+4,control,11.1
+5,control,10.0
+6,treatment,14.2
+7,treatment,15.1
+8,treatment,13.8
+9,treatment,14.5
+10,treatment,15.0

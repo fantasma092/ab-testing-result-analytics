@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+scipy
+statsmodels
+scikit-learn
+python-jose[cryptography]
+bcrypt
+python-multipart
+sqlalchemy
+pydantic
+email-validator
+pydantic-settings
+plotly
+pytest
+httpx
